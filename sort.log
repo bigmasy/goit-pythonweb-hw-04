@@ -1,0 +1,258 @@
+2025-11-04 15:09:24,392 - INFO - Сканування папки: test...
+2025-11-04 15:09:24,395 - INFO - Скопійовано: test/test copy 11.doc -> dist/doc/test copy 11.doc
+2025-11-04 15:09:24,395 - INFO - Скопійовано: test/test copy 18.jpg -> dist/jpg/test copy 18.jpg
+2025-11-04 15:09:24,395 - INFO - Скопійовано: test/test copy 18.png -> dist/png/test copy 18.png
+2025-11-04 15:09:24,396 - INFO - Скопійовано: test/test copy 12.mp3 -> dist/mp3/test copy 12.mp3
+2025-11-04 15:09:24,396 - INFO - Скопійовано: test/test copy 13.mp3 -> dist/mp3/test copy 13.mp3
+2025-11-04 15:09:24,397 - INFO - Скопійовано: test/test copy 11.md -> dist/md/test copy 11.md
+2025-11-04 15:09:24,398 - INFO - Скопійовано: test/test copy 19.png -> dist/png/test copy 19.png
+2025-11-04 15:09:24,398 - INFO - Скопійовано: test/test copy.md -> dist/md/test copy.md
+2025-11-04 15:09:24,398 - INFO - Скопійовано: test/test copy 19.jpg -> dist/jpg/test copy 19.jpg
+2025-11-04 15:09:24,399 - INFO - Скопійовано: test/test copy 10.doc -> dist/doc/test copy 10.doc
+2025-11-04 15:09:24,399 - INFO - Скопійовано: test/test copy 12.doc -> dist/doc/test copy 12.doc
+2025-11-04 15:09:24,399 - INFO - Скопійовано: test/test copy 9.md -> dist/md/test copy 9.md
+2025-11-04 15:09:24,400 - INFO - Скопійовано: test/test copy 2.txt -> dist/txt/test copy 2.txt
+2025-11-04 15:09:24,400 - INFO - Скопійовано: test/test copy 11.mp3 -> dist/mp3/test copy 11.mp3
+2025-11-04 15:09:24,401 - INFO - Скопійовано: test/test copy 10.mp3 -> dist/mp3/test copy 10.mp3
+2025-11-04 15:09:24,401 - INFO - Скопійовано: test/test copy 3.txt -> dist/txt/test copy 3.txt
+2025-11-04 15:09:24,401 - INFO - Скопійовано: test/test copy 15.md -> dist/md/test copy 15.md
+2025-11-04 15:09:24,402 - INFO - Скопійовано: test/test copy 13.doc -> dist/doc/test copy 13.doc
+2025-11-04 15:09:24,403 - INFO - Скопійовано: test/test copy 8.md -> dist/md/test copy 8.md
+2025-11-04 15:09:24,403 - INFO - Скопійовано: test/test copy 17.doc -> dist/doc/test copy 17.doc
+2025-11-04 15:09:24,404 - INFO - Скопійовано: test/test copy 7.txt -> dist/txt/test copy 7.txt
+2025-11-04 15:09:24,405 - INFO - Скопійовано: test/test copy 14.mp3 -> dist/mp3/test copy 14.mp3
+2025-11-04 15:09:24,405 - INFO - Скопійовано: test/test copy 20.md -> dist/md/test copy 20.md
+2025-11-04 15:09:24,405 - INFO - Скопійовано: test/test copy 15.mp3 -> dist/mp3/test copy 15.mp3
+2025-11-04 15:09:24,406 - INFO - Скопійовано: test/test copy 14.md -> dist/md/test copy 14.md
+2025-11-04 15:09:24,406 - INFO - Скопійовано: test/test copy 6.txt -> dist/txt/test copy 6.txt
+2025-11-04 15:09:24,406 - INFO - Скопійовано: test/test copy 16.doc -> dist/doc/test copy 16.doc
+2025-11-04 15:09:24,407 - INFO - Скопійовано: test/test copy 14.doc -> dist/doc/test copy 14.doc
+2025-11-04 15:09:24,407 - INFO - Скопійовано: test/test copy 4.txt -> dist/txt/test copy 4.txt
+2025-11-04 15:09:24,408 - INFO - Скопійовано: test/test copy 17.mp3 -> dist/mp3/test copy 17.mp3
+2025-11-04 15:09:24,408 - INFO - Скопійовано: test/test copy 10.md -> dist/md/test copy 10.md
+2025-11-04 15:09:24,409 - INFO - Скопійовано: test/test copy 16.mp3 -> dist/mp3/test copy 16.mp3
+2025-11-04 15:09:24,409 - INFO - Скопійовано: test/test copy 5.txt -> dist/txt/test copy 5.txt
+2025-11-04 15:09:24,411 - INFO - Скопійовано: test/test copy.png -> dist/png/test copy.png
+2025-11-04 15:09:24,411 - INFO - Скопійовано: test/test copy 20.png -> dist/png/test copy 20.png
+2025-11-04 15:09:24,411 - INFO - Скопійовано: test/test copy.jpg -> dist/jpg/test copy.jpg
+2025-11-04 15:09:24,412 - INFO - Скопійовано: test/test copy 20.jpg -> dist/jpg/test copy 20.jpg
+2025-11-04 15:09:24,412 - INFO - Скопійовано: test/test copy 15.doc -> dist/doc/test copy 15.doc
+2025-11-04 15:09:24,413 - INFO - Скопійовано: test/test copy 9.doc -> dist/doc/test copy 9.doc
+2025-11-04 15:09:24,414 - INFO - Скопійовано: test/test copy 7.md -> dist/md/test copy 7.md
+2025-11-04 15:09:24,415 - INFO - Скопійовано: test/test copy 19.txt -> dist/txt/test copy 19.txt
+2025-11-04 15:09:24,416 - INFO - Скопійовано: test/test copy 18.txt -> dist/txt/test copy 18.txt
+2025-11-04 15:09:24,417 - INFO - Скопійовано: test/test.doc -> dist/doc/test.doc
+2025-11-04 15:09:24,417 - INFO - Скопійовано: test/test copy 8.doc -> dist/doc/test copy 8.doc
+2025-11-04 15:09:24,417 - INFO - Скопійовано: test/test copy 3.md -> dist/md/test copy 3.md
+2025-11-04 15:09:24,417 - INFO - Скопійовано: test/test copy 3.jpg -> dist/jpg/test copy 3.jpg
+2025-11-04 15:09:24,418 - INFO - Скопійовано: test/test copy 3.png -> dist/png/test copy 3.png
+2025-11-04 15:09:24,418 - INFO - Скопійовано: test/test copy 8.mp3 -> dist/mp3/test copy 8.mp3
+2025-11-04 15:09:24,419 - INFO - Скопійовано: test/test copy 9.mp3 -> dist/mp3/test copy 9.mp3
+2025-11-04 15:09:24,419 - INFO - Скопійовано: test/test copy 2.png -> dist/png/test copy 2.png
+2025-11-04 15:09:24,420 - INFO - Скопійовано: test/test copy 2.jpg -> dist/jpg/test copy 2.jpg
+2025-11-04 15:09:24,420 - INFO - Скопійовано: test/test.mp3 -> dist/mp3/test.mp3
+2025-11-04 15:09:24,421 - INFO - Скопійовано: test/test copy 2.md -> dist/md/test copy 2.md
+2025-11-04 15:09:24,421 - INFO - Скопійовано: test/test copy 6.jpg -> dist/jpg/test copy 6.jpg
+2025-11-04 15:09:24,422 - INFO - Скопійовано: test/test copy 7.png -> dist/png/test copy 7.png
+2025-11-04 15:09:24,422 - INFO - Скопійовано: test/test copy 6.png -> dist/png/test copy 6.png
+2025-11-04 15:09:24,422 - INFO - Скопійовано: test/test copy 7.jpg -> dist/jpg/test copy 7.jpg
+2025-11-04 15:09:24,422 - INFO - Скопійовано: test/test copy 5.jpg -> dist/jpg/test copy 5.jpg
+2025-11-04 15:09:24,423 - INFO - Скопійовано: test/test copy 5.png -> dist/png/test copy 5.png
+2025-11-04 15:09:24,423 - INFO - Скопійовано: test/test copy 6.md -> dist/md/test copy 6.md
+2025-11-04 15:09:24,424 - INFO - Скопійовано: test/test copy.txt -> dist/txt/test copy.txt
+2025-11-04 15:09:24,424 - INFO - Скопійовано: test/test copy 20.txt -> dist/txt/test copy 20.txt
+2025-11-04 15:09:24,425 - INFO - Скопійовано: test/test copy 4.png -> dist/png/test copy 4.png
+2025-11-04 15:09:24,426 - INFO - Скопійовано: test/test copy 4.jpg -> dist/jpg/test copy 4.jpg
+2025-11-04 15:09:24,427 - INFO - Скопійовано: test/test copy 9.jpg -> dist/jpg/test copy 9.jpg
+2025-11-04 15:09:24,427 - INFO - Скопійовано: test/test copy 9.png -> dist/png/test copy 9.png
+2025-11-04 15:09:24,428 - INFO - Скопійовано: test/test copy 10.txt -> dist/txt/test copy 10.txt
+2025-11-04 15:09:24,428 - INFO - Скопійовано: test/test copy 3.mp3 -> dist/mp3/test copy 3.mp3
+2025-11-04 15:09:24,428 - INFO - Скопійовано: test/test.jpg -> dist/jpg/test.jpg
+2025-11-04 15:09:24,429 - INFO - Скопійовано: test/test copy 2.mp3 -> dist/mp3/test copy 2.mp3
+2025-11-04 15:09:24,429 - INFO - Скопійовано: test/test.png -> dist/png/test.png
+2025-11-04 15:09:24,429 - INFO - Скопійовано: test/test copy 11.txt -> dist/txt/test copy 11.txt
+2025-11-04 15:09:24,430 - INFO - Скопійовано: test/test copy 8.png -> dist/png/test copy 8.png
+2025-11-04 15:09:24,431 - INFO - Скопійовано: test/test copy 8.jpg -> dist/jpg/test copy 8.jpg
+2025-11-04 15:09:24,431 - INFO - Скопійовано: test/test copy 3.doc -> dist/doc/test copy 3.doc
+2025-11-04 15:09:24,431 - INFO - Скопійовано: test/test copy 5.md -> dist/md/test copy 5.md
+2025-11-04 15:09:24,432 - INFO - Скопійовано: test/test copy 13.txt -> dist/txt/test copy 13.txt
+2025-11-04 15:09:24,433 - INFO - Скопійовано: test/test copy 12.txt -> dist/txt/test copy 12.txt
+2025-11-04 15:09:24,433 - INFO - Скопійовано: test/test copy 19.md -> dist/md/test copy 19.md
+2025-11-04 15:09:24,433 - INFO - Скопійовано: test/test copy 2.doc -> dist/doc/test copy 2.doc
+2025-11-04 15:09:24,434 - INFO - Скопійовано: test/test copy 6.doc -> dist/doc/test copy 6.doc
+2025-11-04 15:09:24,434 - INFO - Скопійовано: test/test copy 4.md -> dist/md/test copy 4.md
+2025-11-04 15:09:24,434 - INFO - Скопійовано: test/test copy 16.txt -> dist/txt/test copy 16.txt
+2025-11-04 15:09:24,435 - INFO - Скопійовано: test/test copy 5.mp3 -> dist/mp3/test copy 5.mp3
+2025-11-04 15:09:24,436 - INFO - Скопійовано: test/test copy 17.txt -> dist/txt/test copy 17.txt
+2025-11-04 15:09:24,436 - INFO - Скопійовано: test/test copy 4.mp3 -> dist/mp3/test copy 4.mp3
+2025-11-04 15:09:24,437 - INFO - Скопійовано: test/test copy 18.md -> dist/md/test copy 18.md
+2025-11-04 15:09:24,437 - INFO - Скопійовано: test/test copy 15.txt -> dist/txt/test copy 15.txt
+2025-11-04 15:09:24,437 - INFO - Скопійовано: test/test copy 5.doc -> dist/doc/test copy 5.doc
+2025-11-04 15:09:24,438 - INFO - Скопійовано: test/test copy 7.doc -> dist/doc/test copy 7.doc
+2025-11-04 15:09:24,438 - INFO - Скопійовано: test/test copy 6.mp3 -> dist/mp3/test copy 6.mp3
+2025-11-04 15:09:24,439 - INFO - Скопійовано: test/test copy 7.mp3 -> dist/mp3/test copy 7.mp3
+2025-11-04 15:09:24,439 - INFO - Скопійовано: test/test copy 14.txt -> dist/txt/test copy 14.txt
+2025-11-04 15:09:24,439 - INFO - Скопійовано: test/test copy 4.doc -> dist/doc/test copy 4.doc
+2025-11-04 15:09:24,440 - INFO - Скопійовано: test/test copy 11.jpg -> dist/jpg/test copy 11.jpg
+2025-11-04 15:09:24,440 - INFO - Скопійовано: test/test copy 18.doc -> dist/doc/test copy 18.doc
+2025-11-04 15:09:24,441 - INFO - Скопійовано: test/test.txt -> dist/txt/test.txt
+2025-11-04 15:09:24,441 - INFO - Скопійовано: test/test copy 11.png -> dist/png/test copy 11.png
+2025-11-04 15:09:24,442 - INFO - Скопійовано: test/test copy 8.txt -> dist/txt/test copy 8.txt
+2025-11-04 15:09:24,442 - INFO - Скопійовано: test/test copy 9.txt -> dist/txt/test copy 9.txt
+2025-11-04 15:09:24,444 - INFO - Скопійовано: test/test copy 17.md -> dist/md/test copy 17.md
+2025-11-04 15:09:24,444 - INFO - Скопійовано: test/test copy 19.doc -> dist/doc/test copy 19.doc
+2025-11-04 15:09:24,444 - INFO - Скопійовано: test/test copy 10.jpg -> dist/jpg/test copy 10.jpg
+2025-11-04 15:09:24,445 - INFO - Скопійовано: test/test copy 10.png -> dist/png/test copy 10.png
+2025-11-04 15:09:24,445 - INFO - Скопійовано: test/test copy 12.jpg -> dist/jpg/test copy 12.jpg
+2025-11-04 15:09:24,445 - INFO - Скопійовано: test/test copy 12.png -> dist/png/test copy 12.png
+2025-11-04 15:09:24,445 - INFO - Скопійовано: test/test copy 18.mp3 -> dist/mp3/test copy 18.mp3
+2025-11-04 15:09:24,446 - INFO - Скопійовано: test/test copy 19.mp3 -> dist/mp3/test copy 19.mp3
+2025-11-04 15:09:24,447 - INFO - Скопійовано: test/test.md -> dist/md/test.md
+2025-11-04 15:09:24,447 - INFO - Скопійовано: test/test copy 13.md -> dist/md/test copy 13.md
+2025-11-04 15:09:24,448 - INFO - Скопійовано: test/test copy 13.png -> dist/png/test copy 13.png
+2025-11-04 15:09:24,448 - INFO - Скопійовано: test/test copy 13.jpg -> dist/jpg/test copy 13.jpg
+2025-11-04 15:09:24,449 - INFO - Скопійовано: test/test copy 17.jpg -> dist/jpg/test copy 17.jpg
+2025-11-04 15:09:24,449 - INFO - Скопійовано: test/test copy 17.png -> dist/png/test copy 17.png
+2025-11-04 15:09:24,449 - INFO - Скопійовано: test/test copy 20.mp3 -> dist/mp3/test copy 20.mp3
+2025-11-04 15:09:24,450 - INFO - Скопійовано: test/test copy.mp3 -> dist/mp3/test copy.mp3
+2025-11-04 15:09:24,450 - INFO - Скопійовано: test/test copy 12.md -> dist/md/test copy 12.md
+2025-11-04 15:09:24,451 - INFO - Скопійовано: test/test copy 16.png -> dist/png/test copy 16.png
+2025-11-04 15:09:24,451 - INFO - Скопійовано: test/test copy 16.jpg -> dist/jpg/test copy 16.jpg
+2025-11-04 15:09:24,452 - INFO - Скопійовано: test/test copy 14.jpg -> dist/jpg/test copy 14.jpg
+2025-11-04 15:09:24,452 - INFO - Скопійовано: test/test copy 14.png -> dist/png/test copy 14.png
+2025-11-04 15:09:24,453 - INFO - Скопійовано: test/test copy 20.doc -> dist/doc/test copy 20.doc
+2025-11-04 15:09:24,453 - INFO - Скопійовано: test/test copy 16.md -> dist/md/test copy 16.md
+2025-11-04 15:09:24,453 - INFO - Скопійовано: test/test copy 15.jpg -> dist/jpg/test copy 15.jpg
+2025-11-04 15:09:24,453 - INFO - Скопійовано: test/test copy 15.png -> dist/png/test copy 15.png
+2025-11-04 15:09:24,453 - INFO - Скопійовано: test/test copy.doc -> dist/doc/test copy.doc
+2025-11-04 15:09:24,464 - INFO - Знайдено 126 файлів. Початок асинхронного копіювання...
+2025-11-04 15:09:24,464 - INFO - Сортування завершено за 0.07 секунд.
+2025-11-04 15:10:10,588 - INFO - Сканування папки: test...
+2025-11-04 15:10:10,591 - INFO - Скопійовано: test/test copy 11.doc -> output/doc/test copy 11.doc
+2025-11-04 15:10:10,591 - INFO - Скопійовано: test/test copy 18.jpg -> output/jpg/test copy 18.jpg
+2025-11-04 15:10:10,591 - INFO - Скопійовано: test/test copy 18.png -> output/png/test copy 18.png
+2025-11-04 15:10:10,592 - INFO - Скопійовано: test/test copy 12.mp3 -> output/mp3/test copy 12.mp3
+2025-11-04 15:10:10,592 - INFO - Скопійовано: test/test copy 13.mp3 -> output/mp3/test copy 13.mp3
+2025-11-04 15:10:10,593 - INFO - Скопійовано: test/test copy 11.md -> output/md/test copy 11.md
+2025-11-04 15:10:10,593 - INFO - Скопійовано: test/test copy 19.png -> output/png/test copy 19.png
+2025-11-04 15:10:10,594 - INFO - Скопійовано: test/test copy.md -> output/md/test copy.md
+2025-11-04 15:10:10,595 - INFO - Скопійовано: test/test copy 19.jpg -> output/jpg/test copy 19.jpg
+2025-11-04 15:10:10,595 - INFO - Скопійовано: test/test copy 10.doc -> output/doc/test copy 10.doc
+2025-11-04 15:10:10,595 - INFO - Скопійовано: test/test copy 12.doc -> output/doc/test copy 12.doc
+2025-11-04 15:10:10,596 - INFO - Скопійовано: test/test copy 2.txt -> output/txt/test copy 2.txt
+2025-11-04 15:10:10,596 - INFO - Скопійовано: test/test copy 9.md -> output/md/test copy 9.md
+2025-11-04 15:10:10,597 - INFO - Скопійовано: test/test copy 11.mp3 -> output/mp3/test copy 11.mp3
+2025-11-04 15:10:10,598 - INFO - Скопійовано: test/test copy 10.mp3 -> output/mp3/test copy 10.mp3
+2025-11-04 15:10:10,598 - INFO - Скопійовано: test/test copy 15.md -> output/md/test copy 15.md
+2025-11-04 15:10:10,599 - INFO - Скопійовано: test/test copy 3.txt -> output/txt/test copy 3.txt
+2025-11-04 15:10:10,599 - INFO - Скопійовано: test/test copy 17.doc -> output/doc/test copy 17.doc
+2025-11-04 15:10:10,600 - INFO - Скопійовано: test/test copy 13.doc -> output/doc/test copy 13.doc
+2025-11-04 15:10:10,600 - INFO - Скопійовано: test/test copy 8.md -> output/md/test copy 8.md
+2025-11-04 15:10:10,602 - INFO - Скопійовано: test/test copy 7.txt -> output/txt/test copy 7.txt
+2025-11-04 15:10:10,602 - INFO - Скопійовано: test/test copy 14.mp3 -> output/mp3/test copy 14.mp3
+2025-11-04 15:10:10,602 - INFO - Скопійовано: test/test copy 20.md -> output/md/test copy 20.md
+2025-11-04 15:10:10,602 - INFO - Скопійовано: test/test copy 15.mp3 -> output/mp3/test copy 15.mp3
+2025-11-04 15:10:10,603 - INFO - Скопійовано: test/test copy 14.md -> output/md/test copy 14.md
+2025-11-04 15:10:10,603 - INFO - Скопійовано: test/test copy 6.txt -> output/txt/test copy 6.txt
+2025-11-04 15:10:10,604 - INFO - Скопійовано: test/test copy 16.doc -> output/doc/test copy 16.doc
+2025-11-04 15:10:10,605 - INFO - Скопійовано: test/test copy 4.txt -> output/txt/test copy 4.txt
+2025-11-04 15:10:10,605 - INFO - Скопійовано: test/test copy 14.doc -> output/doc/test copy 14.doc
+2025-11-04 15:10:10,605 - INFO - Скопійовано: test/test copy 17.mp3 -> output/mp3/test copy 17.mp3
+2025-11-04 15:10:10,607 - INFO - Скопійовано: test/test copy 10.md -> output/md/test copy 10.md
+2025-11-04 15:10:10,607 - INFO - Скопійовано: test/test copy 16.mp3 -> output/mp3/test copy 16.mp3
+2025-11-04 15:10:10,608 - INFO - Скопійовано: test/test copy 5.txt -> output/txt/test copy 5.txt
+2025-11-04 15:10:10,608 - INFO - Скопійовано: test/test copy 20.png -> output/png/test copy 20.png
+2025-11-04 15:10:10,609 - INFO - Скопійовано: test/test copy.png -> output/png/test copy.png
+2025-11-04 15:10:10,609 - INFO - Скопійовано: test/test copy.jpg -> output/jpg/test copy.jpg
+2025-11-04 15:10:10,610 - INFO - Скопійовано: test/test copy 20.jpg -> output/jpg/test copy 20.jpg
+2025-11-04 15:10:10,610 - INFO - Скопійовано: test/test copy 9.doc -> output/doc/test copy 9.doc
+2025-11-04 15:10:10,610 - INFO - Скопійовано: test/test copy 15.doc -> output/doc/test copy 15.doc
+2025-11-04 15:10:10,611 - INFO - Скопійовано: test/test copy 7.md -> output/md/test copy 7.md
+2025-11-04 15:10:10,611 - INFO - Скопійовано: test/test copy 19.txt -> output/txt/test copy 19.txt
+2025-11-04 15:10:10,611 - INFO - Скопійовано: test/test.doc -> output/doc/test.doc
+2025-11-04 15:10:10,612 - INFO - Скопійовано: test/test copy 18.txt -> output/txt/test copy 18.txt
+2025-11-04 15:10:10,613 - INFO - Скопійовано: test/test copy 8.doc -> output/doc/test copy 8.doc
+2025-11-04 15:10:10,614 - INFO - Скопійовано: test/test copy 3.jpg -> output/jpg/test copy 3.jpg
+2025-11-04 15:10:10,614 - INFO - Скопійовано: test/test copy 3.md -> output/md/test copy 3.md
+2025-11-04 15:10:10,614 - INFO - Скопійовано: test/test copy 3.png -> output/png/test copy 3.png
+2025-11-04 15:10:10,614 - INFO - Скопійовано: test/test copy 9.mp3 -> output/mp3/test copy 9.mp3
+2025-11-04 15:10:10,615 - INFO - Скопійовано: test/test copy 8.mp3 -> output/mp3/test copy 8.mp3
+2025-11-04 15:10:10,616 - INFO - Скопійовано: test/test.mp3 -> output/mp3/test.mp3
+2025-11-04 15:10:10,616 - INFO - Скопійовано: test/test copy 2.jpg -> output/jpg/test copy 2.jpg
+2025-11-04 15:10:10,616 - INFO - Скопійовано: test/test copy 2.png -> output/png/test copy 2.png
+2025-11-04 15:10:10,616 - INFO - Скопійовано: test/test copy 2.md -> output/md/test copy 2.md
+2025-11-04 15:10:10,617 - INFO - Скопійовано: test/test copy 6.jpg -> output/jpg/test copy 6.jpg
+2025-11-04 15:10:10,618 - INFO - Скопійовано: test/test copy 6.png -> output/png/test copy 6.png
+2025-11-04 15:10:10,618 - INFO - Скопійовано: test/test copy 7.png -> output/png/test copy 7.png
+2025-11-04 15:10:10,618 - INFO - Скопійовано: test/test copy 7.jpg -> output/jpg/test copy 7.jpg
+2025-11-04 15:10:10,619 - INFO - Скопійовано: test/test copy 6.md -> output/md/test copy 6.md
+2025-11-04 15:10:10,619 - INFO - Скопійовано: test/test copy 5.jpg -> output/jpg/test copy 5.jpg
+2025-11-04 15:10:10,619 - INFO - Скопійовано: test/test copy 5.png -> output/png/test copy 5.png
+2025-11-04 15:10:10,620 - INFO - Скопійовано: test/test copy.txt -> output/txt/test copy.txt
+2025-11-04 15:10:10,621 - INFO - Скопійовано: test/test copy 20.txt -> output/txt/test copy 20.txt
+2025-11-04 15:10:10,621 - INFO - Скопійовано: test/test copy 4.jpg -> output/jpg/test copy 4.jpg
+2025-11-04 15:10:10,621 - INFO - Скопійовано: test/test copy 4.png -> output/png/test copy 4.png
+2025-11-04 15:10:10,622 - INFO - Скопійовано: test/test copy 9.jpg -> output/jpg/test copy 9.jpg
+2025-11-04 15:10:10,623 - INFO - Скопійовано: test/test copy 9.png -> output/png/test copy 9.png
+2025-11-04 15:10:10,623 - INFO - Скопійовано: test/test copy 10.txt -> output/txt/test copy 10.txt
+2025-11-04 15:10:10,623 - INFO - Скопійовано: test/test copy 3.mp3 -> output/mp3/test copy 3.mp3
+2025-11-04 15:10:10,623 - INFO - Скопійовано: test/test copy 2.mp3 -> output/mp3/test copy 2.mp3
+2025-11-04 15:10:10,624 - INFO - Скопійовано: test/test.jpg -> output/jpg/test.jpg
+2025-11-04 15:10:10,624 - INFO - Скопійовано: test/test copy 11.txt -> output/txt/test copy 11.txt
+2025-11-04 15:10:10,624 - INFO - Скопійовано: test/test.png -> output/png/test.png
+2025-11-04 15:10:10,625 - INFO - Скопійовано: test/test copy 8.png -> output/png/test copy 8.png
+2025-11-04 15:10:10,625 - INFO - Скопійовано: test/test copy 8.jpg -> output/jpg/test copy 8.jpg
+2025-11-04 15:10:10,626 - INFO - Скопійовано: test/test copy 3.doc -> output/doc/test copy 3.doc
+2025-11-04 15:10:10,626 - INFO - Скопійовано: test/test copy 12.txt -> output/txt/test copy 12.txt
+2025-11-04 15:10:10,626 - INFO - Скопійовано: test/test copy 5.md -> output/md/test copy 5.md
+2025-11-04 15:10:10,626 - INFO - Скопійовано: test/test copy 13.txt -> output/txt/test copy 13.txt
+2025-11-04 15:10:10,627 - INFO - Скопійовано: test/test copy 19.md -> output/md/test copy 19.md
+2025-11-04 15:10:10,628 - INFO - Скопійовано: test/test copy 2.doc -> output/doc/test copy 2.doc
+2025-11-04 15:10:10,628 - INFO - Скопійовано: test/test copy 6.doc -> output/doc/test copy 6.doc
+2025-11-04 15:10:10,629 - INFO - Скопійовано: test/test copy 16.txt -> output/txt/test copy 16.txt
+2025-11-04 15:10:10,629 - INFO - Скопійовано: test/test copy 4.md -> output/md/test copy 4.md
+2025-11-04 15:10:10,629 - INFO - Скопійовано: test/test copy 5.mp3 -> output/mp3/test copy 5.mp3
+2025-11-04 15:10:10,630 - INFO - Скопійовано: test/test copy 4.mp3 -> output/mp3/test copy 4.mp3
+2025-11-04 15:10:10,630 - INFO - Скопійовано: test/test copy 17.txt -> output/txt/test copy 17.txt
+2025-11-04 15:10:10,631 - INFO - Скопійовано: test/test copy 7.doc -> output/doc/test copy 7.doc
+2025-11-04 15:10:10,631 - INFO - Скопійовано: test/test copy 18.md -> output/md/test copy 18.md
+2025-11-04 15:10:10,631 - INFO - Скопійовано: test/test copy 5.doc -> output/doc/test copy 5.doc
+2025-11-04 15:10:10,632 - INFO - Скопійовано: test/test copy 6.mp3 -> output/mp3/test copy 6.mp3
+2025-11-04 15:10:10,632 - INFO - Скопійовано: test/test copy 15.txt -> output/txt/test copy 15.txt
+2025-11-04 15:10:10,632 - INFO - Скопійовано: test/test copy 7.mp3 -> output/mp3/test copy 7.mp3
+2025-11-04 15:10:10,633 - INFO - Скопійовано: test/test copy 14.txt -> output/txt/test copy 14.txt
+2025-11-04 15:10:10,633 - INFO - Скопійовано: test/test copy 11.jpg -> output/jpg/test copy 11.jpg
+2025-11-04 15:10:10,635 - INFO - Скопійовано: test/test copy 4.doc -> output/doc/test copy 4.doc
+2025-11-04 15:10:10,636 - INFO - Скопійовано: test/test copy 18.doc -> output/doc/test copy 18.doc
+2025-11-04 15:10:10,636 - INFO - Скопійовано: test/test.txt -> output/txt/test.txt
+2025-11-04 15:10:10,637 - INFO - Скопійовано: test/test copy 11.png -> output/png/test copy 11.png
+2025-11-04 15:10:10,637 - INFO - Скопійовано: test/test copy 8.txt -> output/txt/test copy 8.txt
+2025-11-04 15:10:10,638 - INFO - Скопійовано: test/test copy 9.txt -> output/txt/test copy 9.txt
+2025-11-04 15:10:10,638 - INFO - Скопійовано: test/test copy 17.md -> output/md/test copy 17.md
+2025-11-04 15:10:10,639 - INFO - Скопійовано: test/test copy 10.png -> output/png/test copy 10.png
+2025-11-04 15:10:10,639 - INFO - Скопійовано: test/test copy 19.doc -> output/doc/test copy 19.doc
+2025-11-04 15:10:10,640 - INFO - Скопійовано: test/test copy 10.jpg -> output/jpg/test copy 10.jpg
+2025-11-04 15:10:10,640 - INFO - Скопійовано: test/test copy 12.jpg -> output/jpg/test copy 12.jpg
+2025-11-04 15:10:10,641 - INFO - Скопійовано: test/test copy 18.mp3 -> output/mp3/test copy 18.mp3
+2025-11-04 15:10:10,642 - INFO - Скопійовано: test/test copy 12.png -> output/png/test copy 12.png
+2025-11-04 15:10:10,642 - INFO - Скопійовано: test/test copy 19.mp3 -> output/mp3/test copy 19.mp3
+2025-11-04 15:10:10,642 - INFO - Скопійовано: test/test.md -> output/md/test.md
+2025-11-04 15:10:10,642 - INFO - Скопійовано: test/test copy 13.md -> output/md/test copy 13.md
+2025-11-04 15:10:10,643 - INFO - Скопійовано: test/test copy 13.png -> output/png/test copy 13.png
+2025-11-04 15:10:10,643 - INFO - Скопійовано: test/test copy 13.jpg -> output/jpg/test copy 13.jpg
+2025-11-04 15:10:10,643 - INFO - Скопійовано: test/test copy 17.jpg -> output/jpg/test copy 17.jpg
+2025-11-04 15:10:10,644 - INFO - Скопійовано: test/test copy 17.png -> output/png/test copy 17.png
+2025-11-04 15:10:10,645 - INFO - Скопійовано: test/test copy 20.mp3 -> output/mp3/test copy 20.mp3
+2025-11-04 15:10:10,645 - INFO - Скопійовано: test/test copy.mp3 -> output/mp3/test copy.mp3
+2025-11-04 15:10:10,646 - INFO - Скопійовано: test/test copy 12.md -> output/md/test copy 12.md
+2025-11-04 15:10:10,646 - INFO - Скопійовано: test/test copy 16.png -> output/png/test copy 16.png
+2025-11-04 15:10:10,646 - INFO - Скопійовано: test/test copy 16.jpg -> output/jpg/test copy 16.jpg
+2025-11-04 15:10:10,647 - INFO - Скопійовано: test/test copy 14.png -> output/png/test copy 14.png
+2025-11-04 15:10:10,648 - INFO - Скопійовано: test/test copy 14.jpg -> output/jpg/test copy 14.jpg
+2025-11-04 15:10:10,649 - INFO - Скопійовано: test/test copy 15.png -> output/png/test copy 15.png
+2025-11-04 15:10:10,649 - INFO - Скопійовано: test/test copy 16.md -> output/md/test copy 16.md
+2025-11-04 15:10:10,649 - INFO - Скопійовано: test/test copy 20.doc -> output/doc/test copy 20.doc
+2025-11-04 15:10:10,649 - INFO - Скопійовано: test/test copy 15.jpg -> output/jpg/test copy 15.jpg
+2025-11-04 15:10:10,649 - INFO - Скопійовано: test/test copy.doc -> output/doc/test copy.doc
+2025-11-04 15:10:10,659 - INFO - Знайдено 126 файлів. Початок асинхронного копіювання...
+2025-11-04 15:10:10,659 - INFO - Сортування завершено за 0.07 секунд.
